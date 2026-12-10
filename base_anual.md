@@ -184,3 +184,30 @@ David y Ainhoa tienen un perfil cultural medio-alto: no todo tiene que ser "para
 - 3 dic 2026: Bosc dels Tions (árboles decorados por los colegios de Igualada, Passeig Verdaguer) empieza el 11 de diciembre — fuera de esta edición por unos días, se añade al radar.
 - 3 dic 2026: nombres — Cristian, cuyo cumpleaños se celebra con una merienda el sábado 5 de diciembre por la tarde (bloquea esa franja).
 
+## Puntos Atlas Obscura en Madrid (rotación semanal) — actualización 10 dic 2026
+
+- [x] Casa de Fieras del Retiro (House of Beasts) — restos del antiguo zoológico municipal de Madrid, fachada y arcos originales de principios del s. XX, hoy sala de exposiciones dentro del Retiro — **programado 12 dic 2026**. Gratis.
+
+Candidatos nuevos localizados en un repaso parcial de atlasobscura.com/things-to-do/madrid-spain/places (páginas 1, 3, 4 y 5 de 12 — faltan 2 y 6-12 por revisar) — gratis o de entrada simbólica y aptos para Aniol salvo que se diga lo contrario:
+- [ ] "Día y Noche" (cabezas de bebé gigantes, estación de Atocha) — gratis
+- [ ] Tío Pepe Sign (Puerta del Sol) — gratis, muy breve, bueno para combinar con otro plan del centro
+- [ ] Perro Paco (estatua de perro callejero) — gratis
+- [ ] Ahuehuete del Retiro "El Abuelo" (árbol centenario) — gratis, mismo parque que Casa de Fieras; dejar para otra semana para no repetir el Retiro tan pronto
+- [ ] Búnkeres del Parque del Oeste (Guerra Civil) — gratis
+- [ ] Espejos del Callejón del Gato — gratis
+- [ ] Museo Tiflológico (ONCE) — gratuidad sin verificar
+- [ ] Farmacia Juanse (azulejos de farmacia antigua) — gratis, solo para ver desde fuera
+- Museo Reverte Coma (museo forense) — descartado como candidato, contenido no apto para 5 años
+- Jardín Tropical de la Estación de Atocha — sigue cerrado por obras (ver nota 26 nov 2026), no usar hasta reapertura
+- San Antonio de los Alemanes — sigue descartado por precio (12€ con audioguía)
+
+Pendiente: terminar de revisar las páginas 2 y 6-12 del listado de Atlas Obscura para comprobar si Mapa de Juan de la Cosa, El Capricho, Cripta de la Almudena y Panteón de España (ya visitados) aparecen ahí, y ampliar la lista de candidatos nuevos.
+
+## Notas de contexto — actualización 10 dic 2026 (vuelta a Madrid)
+
+- 10 dic 2026: David confirma finde en Madrid (Km 0 de C/ Isabel Ana de siempre) y sin planes fijados. Tiempo (AEMET, predicción 7 días para Madrid): sáb poco nuboso, 2–12°C, 0% lluvia; dom poco nuboso/despejado, 3–11°C, 0-5% lluvia — frío pero seco y soleado ambos días, buen tiempo para exterior a mediodía. Sábado: Feria Mercado de Artesanía de la Comunidad de Madrid (Paseo de Recoletos, gratis, 1-30 dic) + Teatro de Títeres de El Retiro, «El circo de las marionetas» (Pepeluna Títeres, 12:30, a partir de 5 años, confirmado en la web oficial para 12-13 dic) + Casa de Fieras del Retiro (punto Atlas Obscura de la semana, mismo parque). Domingo: Mercado de Navidad de la Plaza Mayor (entrada libre, +100 casetas) + Cortylandia (El Corte Inglés Preciados, "Estación Invernal", pases de mañana 12:00/13:00/14:00, gratis, ~11 min).
+- 10 dic 2026: la hora de liberación de entradas de títeres para este fin de semana concreto (viernes 11 dic 10:00) NO está confirmada por la web oficial para esta función — se tomó de la norma general del teatro (entradas gratis liberadas los viernes a las 10:00) y se avisó así en el banner de la ruta, sin darlo por un dato cerrado.
+- 10 dic 2026: no se pudo confirmar en la web oficial de esmadrid.com ni de Matadero Madrid qué actividades concretas de la programación de Navidad ("Madrid, Navidad de encuentro") caen exactamente el 12-13 dic 2026 (fallos de acceso del lector automático a esmadrid.com y datos de Matadero correspondientes a la edición de 2025-2026 con fechas ya pasadas) — no se incluyó nada de Matadero esta semana por no poder verificarlo; revisar directamente en una próxima edición.
+- 10 dic 2026: se descartó "La Estación de la Navidad" (Museo del Ferrocarril, Delicias) de la ruta de esta semana porque sus fechas confirmadas (5,6,7,8,19,20,26,27 dic) no incluyen el 12-13 dic — pasa al radar para la semana del 19-20 dic. Precio 14€/persona, por encima del máximo de 5€ de la regla fija, pero se deja en el radar como aviso informativo, no como plan a incluir sin más revisión.
+- 10 dic 2026: no se encontró ninguna actividad de "Plazas Vivas" (distrito Centro) para el 12 o 13 de diciembre en el folleto de Navidad vigente — las actividades infantiles de ese programa caen en otras fechas (11, 18-20, 26-27 dic, 3-4 ene).
+
